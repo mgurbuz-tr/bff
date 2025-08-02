@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option go_package = "github.com/mgurbuz-tr/bff/pb";
+
+package services;
+
+import "common.proto";
+
+service UserXCourseService {
+  rpc GetUserXCourses (Empty) returns (UserXCourseList);
+}
+
+message UserXCourse {
+  string userId = 1;
+  string courseId = 2;
+}
+
+message UserXCourseList {
+  repeated UserXCourse userXCourses = 1;
+}

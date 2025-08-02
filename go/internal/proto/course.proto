@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option go_package = "github.com/mgurbuz-tr/bff/pb";
+
+package services;
+
+import "common.proto";
+
+service CourseService {
+  rpc GetCourses (Empty) returns (CourseList);
+}
+
+message Course {
+  string id = 1;
+  string title = 2;
+  string description = 3;
+}
+
+message CourseList {
+  repeated Course courses = 1;
+}
