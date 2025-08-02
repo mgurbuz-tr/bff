@@ -1,7 +1,7 @@
-===========================
+=====
 🧠 BFF (Backend For Frontend)
 GoLang + gRPC + .NET
-===========================
+====
 
 Bu proje, web ve mobil istemciler için özelleştirilmiş veri sunan bir BFF (Backend For Frontend) mimarisidir. 
 Backend GoLang ile yazılmıştır ve üç adet .NET tabanlı GRPC servisle haberleşir.
